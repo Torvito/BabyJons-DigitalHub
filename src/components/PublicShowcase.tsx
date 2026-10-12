@@ -1,7 +1,7 @@
 import React from 'react';
-import { WA_PHONE_BABY_JONS } from '../data/initialData';
 import { Sparkles, Calculator, FolderOpen, Radio } from 'lucide-react';
 import { PortfolioShowcase } from './PortfolioShowcase';
+import { TikTokShowcase } from './TikTokShowcase';
 
 interface PublicShowcaseProps {
   onOpenCalculator: () => void;
@@ -27,31 +27,31 @@ export const PublicShowcase: React.FC<PublicShowcaseProps> = ({
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 text-xs font-bold px-3.5 py-1.5 rounded-full">
               <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-              <span>CREATIVE DIRECTION & VISUAL STRATEGY • ZARAGOZA, ESPAÑA</span>
+              <span>PUBLICIDAD & CONTENIDO SOCIAL • ESPAÑA + NICARAGUA</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight uppercase">
-              Transformo marcas e ideas en{' '}
-              <span className="gradient-text italic">Experiencias Digitales de Alto Valor</span>
+              Haz que tu negocio se vea{' '}
+              <span className="gradient-text italic">actual, claro y memorable</span>
             </h1>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl">
-              Desarrollo de identidad visual premium, producción audiovisual de alta conversión (Reels/TikTok), aplicaciones web y sistemas a la medida para negocios en Zaragoza y toda España.
+              Publicidad, reels, identidad visual y experiencias digitales para pequeñas y medianas empresas de Zaragoza, Nicaragua y toda España.
             </p>
 
             {/* Quick credibility stats */}
             <div className="grid grid-cols-3 gap-3 pt-1 border-t border-slate-800/80">
               <div>
-                <span className="text-xl sm:text-2xl font-black text-amber-400 block">100%</span>
-                <span className="text-[11px] text-slate-400">Entregas a tiempo</span>
+                <span className="text-xl sm:text-2xl font-black text-amber-400 block">PYMES</span>
+                <span className="text-[11px] text-slate-400">Contenido a medida</span>
               </div>
               <div>
-                <span className="text-xl sm:text-2xl font-black text-indigo-400 block">+50</span>
-                <span className="text-[11px] text-slate-400">Marcas asesoradas</span>
+                <span className="text-xl sm:text-2xl font-black text-indigo-400 block">TikTok</span>
+                <span className="text-[11px] text-slate-400">Formatos que frenan el scroll</span>
               </div>
               <div>
-                <span className="text-xl sm:text-2xl font-black text-emerald-400 block">Directo</span>
-                <span className="text-[11px] text-slate-400">Soporte WhatsApp</span>
+                <span className="text-xl sm:text-2xl font-black text-emerald-400 block">ES + NI</span>
+                <span className="text-[11px] text-slate-400">Atención por WhatsApp</span>
               </div>
             </div>
 
@@ -63,7 +63,7 @@ export const PublicShowcase: React.FC<PublicShowcaseProps> = ({
                 className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-extrabold text-xs sm:text-sm px-6 py-3.5 rounded-xl transition shadow-xl shadow-indigo-950 flex items-center gap-2 cursor-pointer"
               >
                 <Calculator className="w-4 h-4 text-amber-300" />
-                <span>Calcular Presupuesto de Proyecto</span>
+                <span>Calcular presupuesto de campaña</span>
               </button>
 
               <button
@@ -86,8 +86,8 @@ export const PublicShowcase: React.FC<PublicShowcaseProps> = ({
               <div className="relative bg-slate-950 rounded-3xl p-3 border border-indigo-500/40 overflow-hidden shadow-2xl">
                 <div className="relative aspect-square rounded-2xl overflow-hidden bg-slate-900">
                   <img
-                    src="/baby-jons-portrait.jpg"
-                    alt="Baby Jons Creative Director"
+                    src="/tiktok/profile-avatar.jpg"
+                    alt="Baby Jons, imagen de perfil actual de TikTok"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-[25%_30%] group-hover:scale-105 transition duration-700"
                     style={{ objectPosition: '25% 30%' }}
@@ -95,22 +95,22 @@ export const PublicShowcase: React.FC<PublicShowcaseProps> = ({
                   {/* Neon overlay badge */}
                   <div className="absolute top-3 left-3 bg-slate-950/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-indigo-500/40 flex items-center gap-2">
                     <Radio className="w-3 h-3 text-red-400 animate-ping" />
-                    <span className="text-[10px] font-extrabold text-white tracking-wider">BABY JONS STUDIO</span>
+                    <span className="text-[10px] font-extrabold text-white tracking-wider">@BABYJONS EN TIKTOK</span>
                   </div>
 
                   <div className="absolute bottom-3 inset-x-3 bg-slate-950/90 backdrop-blur-md p-3 rounded-xl border border-slate-800">
                     <div className="flex items-center justify-between">
                       <div>
                         <h4 className="text-xs font-bold text-white uppercase tracking-wider">Baby Jons</h4>
-                        <p className="text-[10px] text-slate-400">Director Creativo & Estratega</p>
+                        <p className="text-[10px] text-slate-400">Publicidad & contenido social</p>
                       </div>
                       <a
-                        href={`https://wa.me/${WA_PHONE_BABY_JONS}?text=Hola%20Baby%20Jons!%20Vi%20tu%20perfil%20en%20el%20sitio%20web.`}
+                        href="https://www.tiktok.com/@babyjons"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-emerald-600 hover:bg-emerald-500 text-white text-[10px] font-bold px-2.5 py-1.5 rounded-lg transition flex items-center gap-1"
                       >
-                        <span>WhatsApp</span>
+                        <span>TikTok</span>
                       </a>
                     </div>
                   </div>
@@ -121,6 +121,8 @@ export const PublicShowcase: React.FC<PublicShowcaseProps> = ({
 
         </div>
       </div>
+
+      <TikTokShowcase />
 
       {/* Reusable Filterable Portfolio Showcase */}
       <PortfolioShowcase

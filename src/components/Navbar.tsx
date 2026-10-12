@@ -22,9 +22,9 @@ export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => 
           >
             <div className="relative">
               <div className="w-12 h-12 rounded-2xl overflow-hidden border-2 border-indigo-500/40 bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white font-black text-xl shadow-lg shadow-indigo-950/60 group-hover:border-indigo-400 transition">
-                <img 
-                  src="/baby-jons-portrait.jpg" 
-                  alt="Baby Jons" 
+                <img
+                  src="/tiktok/profile-avatar.jpg"
+                  alt="Baby Jons, imagen de perfil de TikTok"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-[25%_30%]"
                   style={{ objectPosition: '25% 30%' }}
@@ -45,11 +45,11 @@ export const Navbar: React.FC<NavbarProps> = ({ activeView, setActiveView }) => 
                   BABY JONS
                 </span>
                 <span className="bg-gradient-to-r from-indigo-500/20 to-purple-500/20 text-indigo-300 text-[10px] font-bold px-2 py-0.5 rounded-full border border-indigo-500/30">
-                  PRO OS
+                  SOCIAL ADS
                 </span>
               </div>
               <p className="text-[11px] text-slate-400 font-medium">
-                Creative Director & Visual Strategist • Zaragoza, España
+                Publicidad & Contenido Social • Zaragoza + Nicaragua
               </p>
             </div>
           </div>

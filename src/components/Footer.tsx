@@ -21,11 +21,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
               </div>
               <div>
                 <p className="font-extrabold text-slate-300 tracking-tight">
-                  BABY JONS — DIGITAL HUB & CLIENT OPERATING SYSTEM
+                  BABY JONS — PUBLICIDAD & CONTENIDO SOCIAL
                 </p>
                 <p className="text-[11px] text-slate-500 flex items-center justify-center sm:justify-start gap-1 mt-0.5">
                   <MapPin className="w-3 h-3 text-indigo-400 inline" />
-                  <span>Zaragoza • Aragón • España</span>
+                  <span>Zaragoza • España + Nicaragua</span>
                 </p>
               </div>
             </div>
@@ -45,7 +45,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
           </div>
 
           <div className="mt-8 pt-6 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-600">
-            <p>© {new Date().getFullYear()} Baby Jons. Todos los derechos reservados. Zaragoza, España.</p>
+            <p>© {new Date().getFullYear()} Baby Jons. Todos los derechos reservados. Zaragoza, España + Nicaragua.</p>
             
             {/* Discrete Footer Links */}
             <div className="flex items-center gap-4 text-slate-500">
