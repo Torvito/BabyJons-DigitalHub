@@ -34,7 +34,7 @@ export const TikTokShowcase: React.FC = () => {
         <div className="max-w-xl space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-fuchsia-400/30 bg-fuchsia-500/10 px-3 py-1.5 text-[11px] font-bold text-fuchsia-200">
             <span className="flex h-5 w-5 items-center justify-center rounded-md bg-white text-[10px] font-black text-slate-950">♪</span>
-            CONTENIDO REAL DEL CANAL
+            EN TIKTOK @BABYJONS
           </div>
 
           <div className="space-y-2">

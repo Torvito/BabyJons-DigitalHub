@@ -1,12 +1,8 @@
 import React, { useState } from 'react';
 import { WA_PHONE_BABY_JONS } from '../data/initialData';
-import { MessageSquare, MapPin, ShieldCheck, Lock, X } from 'lucide-react';
+import { MessageSquare, MapPin, ShieldCheck, X } from 'lucide-react';
 
-interface FooterProps {
-  onNavigateAdmin: () => void;
-}
-
-export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
+export const Footer: React.FC = () => {
   const [showPrivacyModal, setShowPrivacyModal] = useState<boolean>(false);
 
   return (
@@ -21,7 +17,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
               </div>
               <div>
                 <p className="font-extrabold text-slate-300 tracking-tight">
-                  BABY JONS — PUBLICIDAD & CONTENIDO SOCIAL
+                  BABY JONS — CREADOR, INFLUENCER Y MÚSICA URBANA
                 </p>
                 <p className="text-[11px] text-slate-500 flex items-center justify-center sm:justify-start gap-1 mt-0.5">
                   <MapPin className="w-3 h-3 text-indigo-400 inline" />
@@ -55,18 +51,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
                 className="hover:text-slate-300 transition underline underline-offset-2 cursor-pointer"
               >
                 Política de Privacidad
-              </button>
-
-              <span>•</span>
-
-              <button
-                onClick={onNavigateAdmin}
-                id="footer-admin-btn"
-                className="hover:text-indigo-400 text-slate-600 transition flex items-center gap-1 cursor-pointer"
-                title="Acceso restringido para administración"
-              >
-                <Lock className="w-3 h-3" />
-                <span>Admin</span>
               </button>
             </div>
           </div>
@@ -108,7 +92,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
               </div>
 
               <p className="text-[11px] text-slate-400">
-                Al utilizar nuestros estimadores y canales de contacto, usted acepta el tratamiento de sus datos para los fines exclusivamente descritos.
+                Al utilizar nuestros canales de contacto, usted acepta el tratamiento de sus datos para los fines exclusivamente descritos.
               </p>
             </div>
 

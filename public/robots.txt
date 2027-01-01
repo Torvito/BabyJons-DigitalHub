@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baby-jons-digital-hub.vercel.app/sitemap.xml
